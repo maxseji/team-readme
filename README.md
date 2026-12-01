@@ -12,6 +12,11 @@ We are Maxeene Sejira and Yuan Bergonio, we are currently in CS3 and the ninth g
 |  Thia Maxeene A. Sejira   | Student A  |   https://github.com/maxseji           |
 | Sonny Yuan M. Bergonio II | Student B  |   https://github.com/symbergonio30-max |
 
+## Tools We Use
+
+- Google
+- GitHub
+- VS code
 ## Meeting Schedule
 
 | Day | Time |

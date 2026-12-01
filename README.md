@@ -2,7 +2,7 @@
 
 ## About
 
-This repository is for our branching and merge conflict activity.
+We are Maxeene Sejira and Yuan Bergonio, we are currently in CS3 and the ninth grade.
 
 ## Members
 

@@ -1,5 +1,14 @@
 # MaxYuan
 
+## Table of Contents
+- [About](#about)
+- [Members](#members)
+- [Contact](#contact)
+- [Learning Goals](#learning-goals)
+- [Tools We Use](#tools-we-use)
+- [Meeting Schedule](#meeting-schedule)
+
+
 ## About
 
 This course is named Computer science 3, of Grade 9-Cesium, taught by Mr. Kyle Enorio.

@@ -17,6 +17,13 @@ We are Maxeene Sejira and Yuan Bergonio, we are currently in CS3 and the ninth g
 - Google
 - GitHub
 - VS code
+## Meeting Schedule
+
+| Day | Time |
+|---|---|
+| Monday | 3:00 PM – 4:00 PM |
+| Wednesday | 3:00 PM – 4:00 PM |
+| Friday | 2:00 PM – 3:00 PM |
 
 ## Contact
 

@@ -2,6 +2,7 @@
 
 ## About
 
+This course is named Computer science 3, of Grade 9-Cesium, taught by Mr. Kyle Enorio.
 We are Maxeene Sejira and Yuan Bergonio, we are currently in CS3 and the ninth grade.
 
 ## Members

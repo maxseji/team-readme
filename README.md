@@ -12,6 +12,14 @@ We are Maxeene Sejira and Yuan Bergonio, we are currently in CS3 and the ninth g
 |  Thia Maxeene A. Sejira   | Student A  |   https://github.com/maxseji           |
 | Sonny Yuan M. Bergonio II | Student B  |   https://github.com/symbergonio30-max |
 
+## Meeting Schedule
+
+| Day | Time |
+|---|---|
+| Monday | 3:00 PM – 4:00 PM |
+| Wednesday | 3:00 PM – 4:00 PM |
+| Friday | 2:00 PM – 3:00 PM |
+
 ## Contact
 
 Ask us questions through the Issues tab.

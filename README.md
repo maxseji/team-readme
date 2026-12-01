@@ -2,7 +2,7 @@
 
 ## About
 
-This repository is for our branching and merge conflict activity.
+This course is named Computer science 3, of Grade 9-Cesium, taught by Mr. Kyle Enorio.
 
 ## Members
 
